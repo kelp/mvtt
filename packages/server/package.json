@@ -32,8 +32,8 @@
     "@vtt/substrate": "workspace:*",
     "@vtt/system-simple": "workspace:*",
     "@vtt/system-torchbearer": "workspace:*",
-    "better-auth": "^1.3.0",
-    "ws": "^8.18.0",
+    "better-auth": "^1.6.11",
+    "ws": "^8.20.1",
     "@vtt/shell-mobile": "workspace:*"
   },
   "devDependencies": {
